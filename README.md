@@ -1,6 +1,6 @@
 # PaperStudio
 
-本地优先的学术文献精读、双语对照与 AI 伴学工作台（Electron + React + Vite + Tailwind CSS + Python FastAPI Sidecar）。
+一个Vibe-Coding的、本地优先的学术文献精读、双语对照与 AI 伴学工作台（Electron + React + Vite + Tailwind CSS + Python FastAPI Sidecar）。
 
 > 这是面向开源发布的 **无 Live2D 版本**：仓库不包含 Live2D 运行时、角色模型、语音/台词语料，也不包含任何个人账号、论文库或本机配置。
 > 程序启动后的配置默认隔离在 `PaperStudio-Public` 目录，不会读取其他安装的账号或阅读记录。
