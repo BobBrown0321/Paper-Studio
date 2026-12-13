@@ -11,7 +11,7 @@
 - **原文 PDF 精读**：双缓冲无闪烁缩放（`Ctrl + 滚轮`）、中键自动滚动、高亮与批注、划词翻译、框选截图、文本框插入、原排版行内编辑。
 - **三模式译文与摘要**：`pdf2zh` 原排版翻译、流式 Markdown 全文译文（KaTeX + 章节导航）、结构化论文摘要；任务由 Python Sidecar 后台托管。
 - **多端 AI 联动**：内嵌 Gemini / DeepSeek / Claude / ChatGPT 网页端；本地 Codex CLI、Antigravity CLI（agy）；直连 DeepSeek / Gemini / OpenAI 兼容 API；论文框选提问与笔记联动。
-- **电路图识别（可选）**：Alt 框选电路图，通过内置 Analog Canvas 在本地生成 SVG 与 SPICE 网表（由设置中的开关启用）。
+- **电路图识别（可选）**：Alt 框选电路图，通过内置 Analog Canvas 在本地生成 SVG 与 SPICE 网表（由设置中的开关启用）。（该功能未修好，慎用）
 - **导入/导出配置**、便携数据目录、多显示器独立面板等。
 
 ## 环境要求
