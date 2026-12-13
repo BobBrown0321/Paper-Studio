@@ -1,0 +1,47 @@
+[
+  {
+    "name": "babeldoc-0.2.33.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/99/e7/f6ffc8ce894e35235894408f2fea0d19f370a2cad7a72e86bf5497670abb/babeldoc-0.2.33.tar.gz",
+    "sha256": "27d42d2e33f9389a1d9987d84854b84ff26ad78972186d8468fe331adcc447ee"
+  },
+  {
+    "name": "certifi-2026.11.20.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/51/33/4cd27639502f010084bcef7a2036391dd637439901341ce1a530f36f6e51/certifi-2026.11.20.tar.gz",
+    "sha256": "af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e"
+  },
+  {
+    "name": "levenshtein-0.27.5.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/81/ab/d55fdebfdee7605df174913708d44f75dfec0ec5e4e5fd8e978bb88897eb/levenshtein-0.27.5.tar.gz",
+    "sha256": "22021caf5867a46fae5ab927bbdcb430599d7e5ee3898449cbbe430ff07b7d08"
+  },
+  {
+    "name": "orjson-3.13.0.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/f2/72/380b97dc45bd162d23afe5194721ef678d9eac7cfaa549fe2873f7f0a518/orjson-3.13.0.tar.gz",
+    "sha256": "d1de5eb04485110c5da4c657e49168995d55e076b1ce60f1a042e254f4186c4f"
+  },
+  {
+    "name": "pdf2zh-1.9.10.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/6a/d9/00f16364df853536961cbc4b1fd57199a299c226b61a32bebd3bd6b5c13d/pdf2zh-1.9.10.tar.gz",
+    "sha256": "26477336fead291b99b840b4facd7ff73ed0b80aa56fbc17c809985fca575bd7"
+  },
+  {
+    "name": "pikepdf-10.18.4.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/07/49/7956d9efa9eba169257e507abdaa2822fcc0c81348a52bc06a576eb808b3/pikepdf-10.18.4.tar.gz",
+    "sha256": "897b3644dc7931f9575fb98489a5f1c225e23be4862d88db95b9f1fc252f985e"
+  },
+  {
+    "name": "pymupdf-1.25.2.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/40/fc/dd8776dc5c2f8cf0e51cf81a5f1de3840996bed7ca03ec768b0733024fb9/pymupdf-1.25.2.tar.gz",
+    "sha256": "9ea88ff1b3ccb359620f106a6fd5ba6877d959d21d78272052c3496ceede6eec"
+  },
+  {
+    "name": "python_levenshtein-0.27.5.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/cb/58/6e554f8a0a36f8a5bb6f3d186d42af46ccc7af275dc467ac55f4269d04fa/python_levenshtein-0.27.5.tar.gz",
+    "sha256": "b01ad92a8e775bae997b60758fb7acc65c8bbd3f77892190616ddc86073c10bd"
+  },
+  {
+    "name": "tqdm-4.70.1.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/0d/ea/b2a5bd54b28a324dae8211928b2d730b6547500342c7e6c6dea08bd0a485/tqdm-4.70.1.tar.gz",
+    "sha256": "cefd0eca11b2a37a3aee776544d4f4ae913f02688135b5556b8788dfa474afc4"
+  }
+]

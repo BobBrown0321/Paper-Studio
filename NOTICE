@@ -1,0 +1,48 @@
+PaperStudio (public source edition, no Live2D)
+Copyright (C) 2026 Bob Brown
+https://github.com/BobBrown0321/Paper-Studio
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU Affero General Public License as published by the Free
+Software Foundation, either version 3 of the License, or (at your option) any
+later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE.  See the GNU Affero General Public License for more details.
+
+You should have received a copy of the GNU Affero General Public License along
+with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+-------------------------------------------------------------------------------
+Additional attribution terms (GNU AGPL-3.0 section 7)
+-------------------------------------------------------------------------------
+
+As permitted by section 7 of the GNU Affero General Public License, the
+following attribution must be preserved:
+
+1. Any modified version, derivative work, or network service that you
+   distribute or make available to others must keep the following credit in its
+   About / credits / legal notices and in its source distribution:
+
+       Based on PaperStudio by Bob Brown
+       https://github.com/BobBrown0321/Paper-Studio
+
+2. You must keep this NOTICE file, the original copyright notices, and the
+   LICENSE file intact.  Modified files must carry prominent notices stating
+   that you changed them (AGPL-3.0 section 5).
+
+3. The "PaperStudio" name and logo are not licensed under the AGPL (see
+   LICENSING.md, "Trademark policy").  Modified versions must not imply that
+   they are the original PaperStudio or that they are endorsed by the author.
+
+-------------------------------------------------------------------------------
+Third-party components
+-------------------------------------------------------------------------------
+
+This public source tree does not include the Live2D runtime, models, or any
+personal data.  It does use third-party components under their own licenses,
+including AGPL-3.0 components (PyMuPDF, pdf2zh, babeldoc, Analog Canvas),
+GPL-2.0-or-later (Levenshtein, via babeldoc), Apache-2.0 (PDF.js), MIT KaTeX
+with SIL OFL-1.1 fonts, and a number of MIT/ISC/BSD/MPL-2.0 libraries.  See
+THIRD_PARTY_NOTICES.md and the licenses/ directory for details.

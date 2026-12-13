@@ -1,0 +1,7 @@
+Analog Canvas MCP and Headless 0.17.119
+Copyright © 2026 Zengchun Chen and Zhishuai Zhang.
+GNU Affero General Public License version 3 only (see LICENSE.md).
+Upstream source https://github.com/cascode-ai/analog-canvas/tree/fea1bb8b264bdcfe20c6bf74e1041f9f27b1f118
+Release https://github.com/cascode-ai/analog-canvas/releases/tag/mcp-v0.17.119
+The two unmodified tools are installed separately by scripts/setup-canvas.py.
+Third-party components, reference materials and assets retain their own terms.

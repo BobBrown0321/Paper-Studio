@@ -1,0 +1,21 @@
+[project]
+name = "paper-studio-sidecar"
+version = "0.1.0"
+description = "Local Python Sidecar for PaperStudio (PyMuPDF + pdf2zh)"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.34.0",
+    "pymupdf>=1.25.0",
+    "httpx>=0.28.0",
+    "pydantic>=2.10.0",
+    "pillow>=11.0.0",
+]
+
+[project.optional-dependencies]
+pdf2zh = [
+    "pdf2zh>=1.9.6",
+    "tencentcloud-sdk-python-tmt<3.1",
+    "tencentcloud-sdk-python-common<3.1",
+    "bitstring<5",
+]
